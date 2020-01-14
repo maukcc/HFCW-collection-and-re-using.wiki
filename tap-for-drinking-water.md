@@ -1,1 +1,4 @@
 a tap for drinking water
+
+
+This method is licensed under CERN OHL v1.2 by MaukCC. All relevant documentation shall be found in this repository.
